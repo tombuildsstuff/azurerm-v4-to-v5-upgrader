@@ -3,7 +3,7 @@ module github.com/tombuildsstuff/azurerm-v4-to-v5-upgrader
 go 1.26.5
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/pmezard/go-difflib v1.0.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
